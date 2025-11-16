@@ -1,0 +1,17 @@
+{
+  "name": "reachinbox-onebox",
+  "version": "1.0.0",
+  "description": "Real-time AI Email Onebox with IMAP IDLE",
+  "author": "Your Name",
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "email",
+    "imap",
+    "elasticsearch",
+    "ai",
+    "gemini",
+    "rag",
+    "real-time"
+  ]
+}
